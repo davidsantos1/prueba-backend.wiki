@@ -16,5 +16,4 @@
 | [HU-14](HU_14)| Generar factura               | L    |          |          | X        |       |
 | [HU-15](HU_15)| Agregar Producto al Catálogo  | L    | X        |          |          |       |
 | [HU-16](HU_16)| Actualizar Estado de Producto | S    | X        |          |          |       |
-| [HU-18](HU_18)| Restaurar Cuenta de usuario   | M    |          |          | X        |       |
 | [HU-19](HU_19)| Ver Perfil de usuario         | S    |          |          | X        |       |
